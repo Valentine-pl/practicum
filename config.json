@@ -1,0 +1,12 @@
+{
+    "sonnet": {
+        "model_id": "us.anthropic.claude-sonnet-4-6",
+        "price_per_1m_input_usd": 3.00,
+        "price_per_1m_output_usd": 15.00
+    },
+    "haiku": {
+        "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+        "price_per_1m_input_usd": 1.00,
+        "price_per_1m_output_usd": 5.00
+    }
+}
